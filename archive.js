@@ -47,7 +47,8 @@
   if (typeof dialog?.showModal !== "function" || !Array.isArray(window.PORTFOLIO_WORKS)) return;
   const works = new Map(window.PORTFOLIO_WORKS.map(work => [String(work.id), work]));
   const links = new Map();
-  for (const link of grid.querySelectorAll("a[data-work]")) {
+  const main = document.querySelector("main");
+  for (const link of main.querySelectorAll(".work-grid a[data-work]")) {
     if (!works.has(link.dataset.work)) continue;
     links.set(link.dataset.work, link);
     link.href = "#work-" + encodeURIComponent(link.dataset.work);
@@ -57,7 +58,6 @@
   const fields = Object.fromEntries([...dialog.querySelectorAll("[data-field]")]
     .map(element => [element.dataset.field, element]));
   const closeButton = dialog.querySelector("[data-close]");
-  const singular = { Проекты: "Проект", Лекции: "Лекция", Экскурсии: "Экскурсия", Выставки: "Выставка" };
   let currentId = null;
   let origin = null;
   let oldOverflow = "";
@@ -67,10 +67,11 @@
     for (const name of ["title", "date", "place", "description", "photoCaption"]) {
       fields[name].textContent = work[name] || "";
     }
-    fields.category.textContent = singular[work.category] || work.category;
+    fields.category.textContent = links.get(work.id).querySelector(".work-category").textContent;
     fields.photo.src = work.photo;
     fields.photo.alt = work.photoAlt || "";
     fields.source.href = work.source;
+    fields.source.textContent = work.sourceLabel || "Открыть публикацию";
     fields.photoSource.hidden = !work.photoSource;
     if (work.photoSource) fields.photoSource.href = work.photoSource;
     else fields.photoSource.removeAttribute("href");
@@ -118,10 +119,13 @@
       limit = Math.max(pageSize, Math.ceil((items.indexOf(item) + 1) / pageSize) * pageSize);
       renderList();
     }
-    link.focus({ preventScroll: fromCard });
+    // Let fragment navigation finish before restoring keyboard focus.
+    setTimeout(() => {
+      if (!dialog.open) link.focus({ preventScroll: fromCard });
+    }, 0);
   }
 
-  grid.addEventListener("click", event => {
+  main.addEventListener("click", event => {
     const link = event.target.closest("a[data-work]");
     if (!link || !links.has(link.dataset.work) || event.button !== 0 ||
         event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -137,7 +141,8 @@
       closing = true;
       history.back();
     } else {
-      history.replaceState(history.state, "", "#archive");
+      const section = links.get(currentId).closest("section");
+      history.replaceState(history.state, "", "#" + section.id);
       syncDialog();
     }
   }

@@ -7,8 +7,11 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CATEGORIES = ("Проекты", "Лекции", "Экскурсии", "Выставки")
-SINGULAR = dict(zip(CATEGORIES, ("Проект", "Лекция", "Экскурсия", "Выставка")))
+ARCHIVE_TYPES = {
+    "Проекты": "Проект", "Лекции": "Лекция", "Экскурсии": "Экскурсия", "Выставки": "Выставка",
+}
+COLLECTIONS = {"Научные работы": "research", "Фотосессии": "photoshoots"}
+WORK_TYPES = {**ARCHIVE_TYPES, "Научные работы": "Научная работа", "Фотосессии": "Фотосессия"}
 START = "<!-- ARCHIVE_START -->"
 END = "<!-- ARCHIVE_END -->"
 
@@ -31,7 +34,7 @@ def card(work):
     return f'''<li class="archive-item" data-category="{category}">
   <a class="work-card" data-work="{escape(work["id"])}" data-category="{category}" href="{escape(work["source"])}">
     <div class="work-cover"><img src="{escape(work["photo"])}" loading="lazy" decoding="async" width="640" height="480" alt=""></div>
-    <div class="work-meta"><span class="work-category">{SINGULAR[category]}</span><span class="work-date">{escape(work["date"])}</span></div>
+    <div class="work-meta"><span class="work-category">{escape(work.get("format", WORK_TYPES[category]))}</span><span class="work-date">{escape(work["date"])}</span></div>
     <h3 class="work-title">{title}</h3>
     <p class="work-place">{escape(work["place"])}</p>
   </a>
@@ -64,30 +67,59 @@ DIALOG = '''<dialog id="work-dialog" aria-labelledby="work-dialog-title">
 </dialog>'''
 
 
-def render(works):
+def render_archive(works):
     filters = []
-    for category in ("Все", *CATEGORIES):
+    for category in ("Все", *ARCHIVE_TYPES):
         pressed = "true" if category == "Все" else "false"
         filters.append(
             f'<button type="button" class="archive-filter" data-category="{category}" '
             f'aria-pressed="{pressed}" aria-controls="archive-grid">{category}</button>'
         )
     cards = "\n".join(card(work) for work in works)
-    return f'''<div class="archive-heading">
+    return f'''<section id="archive" class="layout-width archive-section" aria-labelledby="archive-title">
+<div class="archive-heading">
   <h2 id="archive-title">Архив</h2>
   <span id="archive-count" aria-live="polite" aria-atomic="true">{material_count(len(works))}</span>
 </div>
 <div id="archive-filters" role="group" aria-label="Фильтр по виду работы" hidden>
   {" ".join(filters)}
 </div>
-<ul id="archive-grid" aria-label="Работы Ксении Тороповой">
+<ul id="archive-grid" class="work-grid" aria-labelledby="archive-title">
 {cards}
 </ul>
 <div class="archive-more-wrap">
   <button type="button" id="archive-more" aria-controls="archive-grid" hidden>Показать ещё</button>
 </div>
 <p class="archive-journal"><a href="https://t.me/s/followmylifeflow?q=%23Ophelia_at_the_museum">Выставочные заметки в дневнике Ксении</a></p>
-{DIALOG}'''
+</section>'''
+
+
+def render_collection(category, section_id, works):
+    cards = "\n".join(card(work) for work in works)
+    return f'''<section id="{section_id}" class="layout-width archive-section" aria-labelledby="{section_id}-title">
+<div class="archive-heading">
+  <h2 id="{section_id}-title">{category}</h2>
+  <span class="collection-count">{material_count(len(works))}</span>
+</div>
+<ul class="work-grid" aria-labelledby="{section_id}-title">
+{cards}
+</ul>
+</section>'''
+
+
+def render(works):
+    groups = {category: [] for category in COLLECTIONS}
+    archive = []
+    for work in works:
+        category = work["category"]
+        if category in ARCHIVE_TYPES:
+            archive.append(work)
+        else:
+            groups[category].append(work)
+    sections = [render_archive(archive)]
+    for category, section_id in COLLECTIONS.items():
+        sections.append(render_collection(category, section_id, groups[category]))
+    return "\n".join([*sections, DIALOG])
 
 
 def main():

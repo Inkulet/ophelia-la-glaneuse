@@ -217,6 +217,42 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
+    "id": "spring-portraits",
+    "title": "Майские портреты",
+    "category": "Фотосессии",
+    "format": "Портретная серия",
+    "date": "Запись от 31 мая 2026",
+    "sortDate": "2026-05-31",
+    "place": "Фотограф — Ксюша",
+    "description": "Весенняя серия на прогулке. Ксения опубликовала альбом в последний день мая и подписала его строкой «О, весна без конца и без края…».",
+    "source": "https://t.me/followmylifeflow/5676",
+    "photo": "assets/works/spring-portraits.webp",
+    "photoCaption": "Портрет из майской серии. Фотограф — Ксюша.",
+    "photoSource": "https://t.me/followmylifeflow/5676",
+    "extraSources": [],
+    "sourceLabel": "Смотреть серию"
+  },
+  {
+    "id": "kruglikova-printmaking",
+    "title": "Круг учениц Елизаветы Кругликовой и ленинградская печатная графика",
+    "category": "Научные работы",
+    "format": "Курсовая работа",
+    "date": "Запись от 30 мая 2026",
+    "sortDate": "2026-05-30",
+    "place": "Академия Штиглица",
+    "description": "Курсовая работа о художницах, учившихся у Елизаветы Кругликовой, и ленинградской школе печатной графики. В мае 2026 года Ксения сообщила о сдаче работы.",
+    "source": "https://t.me/followmylifeflow/5664",
+    "photo": "assets/works/kruglikova-printmaking.webp",
+    "photoCaption": "Материалы из дневника Ксении после сдачи курсовой.",
+    "photoSource": "https://t.me/followmylifeflow/5664",
+    "extraSources": [
+      {
+        "title": "О теме работы накануне защиты",
+        "url": "https://t.me/followmylifeflow/5661"
+      }
+    ]
+  },
+  {
     "id": "women-collectors",
     "title": "Собирательницы. Как женщины управляли арт-рынком",
     "category": "Лекции",
@@ -243,6 +279,31 @@ window.PORTFOLIO_WORKS = [
     "photoCaption": "Афиша дискуссии. Лекторий «формат//культкод».",
     "photoSource": "https://t.me/ccuullttuurree/547",
     "extraSources": []
+  },
+  {
+    "id": "april-portraits",
+    "title": "Апрельская серия с Лизой",
+    "category": "Фотосессии",
+    "format": "Портретная серия",
+    "date": "Запись от 26 апреля 2026",
+    "sortDate": "2026-04-26",
+    "place": "Фотограф — Лиза",
+    "description": "Портреты у окна и в кресле. Через несколько дней после съёмки Ксения нашла похожую позу на старой иллюстрации к «Горю от ума».",
+    "source": "https://t.me/followmylifeflow/5520",
+    "photo": "assets/works/april-portraits.webp",
+    "photoCaption": "Портрет Ксении у окна. Фотограф — Лиза.",
+    "photoSource": "https://t.me/followmylifeflow/5520",
+    "extraSources": [
+      {
+        "title": "Другие кадры серии",
+        "url": "https://t.me/followmylifeflow/5535"
+      },
+      {
+        "title": "Об иллюстрации к «Горю от ума»",
+        "url": "https://t.me/followmylifeflow/5541"
+      }
+    ],
+    "sourceLabel": "Смотреть серию"
   },
   {
     "id": "women-impressionists",
@@ -340,16 +401,17 @@ window.PORTFOLIO_WORKS = [
   {
     "id": "ellet",
     "title": "Перевод книги Элизабет Эллет",
-    "category": "Проекты",
+    "category": "Научные работы",
     "date": "Март 2026 · начало работы",
     "sortDate": "2026-03",
     "place": "Академия Штиглица",
-    "description": "Для дипломного перевода Ксения выбрала исторический труд Women Artists in All Ages and Countries, опубликованный в 1859 году.",
+    "description": "Для диплома переводчика Ксения выбрала фрагмент книги Элизабет Эллет Women Artists in All Ages and Countries (1859). В авторской записи — история выбора текста и иллюстрации из издания.",
     "source": "https://t.me/followmylifeflow/5309",
     "photo": "assets/works/ellet.webp",
     "photoCaption": "Оглавление книги Элизабет Эллет Women Artists in All Ages and Countries.",
     "photoSource": "https://t.me/followmylifeflow/5309",
-    "extraSources": []
+    "extraSources": [],
+    "format": "Дипломный перевод"
   },
   {
     "id": "la-glaneuse-meeting",
@@ -385,9 +447,25 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
+    "id": "dress-portraits",
+    "title": "Платье Иры в кадрах Мари",
+    "category": "Фотосессии",
+    "format": "Костюмная съёмка",
+    "date": "Запись от 11 февраля 2026",
+    "sortDate": "2026-02-11",
+    "place": "Фотограф — Мари",
+    "description": "Ксения в платье, созданном Ирой. Серию Мари она сопроводила стихами Николая Заболоцкого о доме, который превратился в музей.",
+    "source": "https://t.me/followmylifeflow/5164",
+    "photo": "assets/works/dress-portraits.webp",
+    "photoCaption": "Ксения в платье Иры. Фотограф — Мари.",
+    "photoSource": "https://t.me/followmylifeflow/5164",
+    "extraSources": [],
+    "sourceLabel": "Смотреть серию"
+  },
+  {
     "id": "hamlet",
     "title": "Интерьер в «Гамлете» Козинцева",
-    "category": "Проекты",
+    "category": "Научные работы",
     "date": "5 декабря 2025",
     "sortDate": "2025-12-05",
     "place": "Академия Штиглица",
@@ -396,12 +474,13 @@ window.PORTFOLIO_WORKS = [
     "photo": "assets/works/hamlet.webp",
     "photoCaption": "Чёрно-белый кадр из материалов к семинару о «Гамлете».",
     "photoSource": "https://t.me/followmylifeflow/4811",
-    "extraSources": []
+    "extraSources": [],
+    "format": "Доклад на семинаре"
   },
   {
     "id": "briullov",
     "title": "Вдохновлённые Брюлловым",
-    "category": "Проекты",
+    "category": "Фотосессии",
     "date": "Декабрь 2025",
     "sortDate": "2025-12",
     "place": "Русский музей и Академия Штиглица",
@@ -410,7 +489,9 @@ window.PORTFOLIO_WORKS = [
     "photo": "assets/works/briullov.webp",
     "photoCaption": "Подготовка костюма к съёмкам проекта о Брюллове.",
     "photoSource": "https://t.me/followmylifeflow/4896",
-    "extraSources": []
+    "extraSources": [],
+    "format": "Костюмная съёмка",
+    "sourceLabel": "Посмотреть кадры со съёмки"
   },
   {
     "id": "fragments-of-eras",
@@ -428,13 +509,13 @@ window.PORTFOLIO_WORKS = [
   },
   {
     "id": "benois-tenisheva",
-    "title": "Александр Бенуа и коллекция Марии Тенишевой",
-    "category": "Проекты",
+    "title": "Вклад А. Н. Бенуа в коллекцию М. К. Тенишевой",
+    "category": "Научные работы",
     "date": "Ноябрь 2025 — март 2026",
     "sortDate": "2025-11",
     "place": "Союз художников и Академия Штиглица, Санкт-Петербург",
-    "description": "Исследование коллекции рисунков и акварелей княгини. Ксения представила его 15 ноября в Союзе художников и 20 марта на Месмахеровских чтениях.",
-    "source": "https://t.me/followmylifeflow/5374",
+    "description": "Ксения исследует, как Александр Бенуа вместе с Марией Тенишевой собирал графику и составлял её каталог. Статья опубликована в «Петербургских искусствоведческих тетрадях», выпуск 81, 2026 год, с. 98–111. До публикации Ксения представила исследование в Союзе художников и на Месмахеровских чтениях.",
+    "source": "https://ais-spb.ru/sbornik/81.pdf#page=98",
     "photo": "assets/works/benois-tenisheva.webp",
     "photoCaption": "Выступление Ксении на Месмахеровских чтениях.",
     "photoSource": "https://t.me/followmylifeflow/5374",
@@ -442,8 +523,14 @@ window.PORTFOLIO_WORKS = [
       {
         "title": "О первом выступлении",
         "url": "https://t.me/followmylifeflow/4752"
+      },
+      {
+        "title": "О выступлении на Месмахеровских чтениях",
+        "url": "https://t.me/followmylifeflow/5374"
       }
-    ]
+    ],
+    "format": "Научная статья",
+    "sourceLabel": "Читать статью (PDF)"
   },
   {
     "id": "city-as-character",
@@ -462,7 +549,7 @@ window.PORTFOLIO_WORKS = [
   {
     "id": "academy-portraits",
     "title": "Фотосерия в Академии",
-    "category": "Проекты",
+    "category": "Фотосессии",
     "date": "Запись от 12 сентября 2025",
     "sortDate": "2025-09-12",
     "place": "Академия Штиглица",
@@ -471,7 +558,9 @@ window.PORTFOLIO_WORKS = [
     "photo": "assets/works/academy-portraits.webp",
     "photoCaption": "Ксения в Академии Штиглица. Фотография Полины (@pollilna).",
     "photoSource": "https://t.me/followmylifeflow/4463",
-    "extraSources": []
+    "extraSources": [],
+    "format": "Портретная серия",
+    "sourceLabel": "Смотреть серию"
   },
   {
     "id": "academy-exhibition-picks",
@@ -615,6 +704,27 @@ window.PORTFOLIO_WORKS = [
     "extraSources": []
   },
   {
+    "id": "water-lilies",
+    "title": "Среди кувшинок",
+    "category": "Фотосессии",
+    "format": "Портретная серия",
+    "date": "Запись от 5 мая 2025",
+    "sortDate": "2025-05-05",
+    "place": "Фотограф — Аня",
+    "description": "Чёрно-белая серия на воде. Кадры с листьями кувшинок Ксения опубликовала накануне своего двадцатилетия.",
+    "source": "https://t.me/followmylifeflow/3906",
+    "photo": "assets/works/water-lilies.webp",
+    "photoCaption": "Кадр из серии на воде. Фотограф — Аня.",
+    "photoSource": "https://t.me/followmylifeflow/3906",
+    "extraSources": [
+      {
+        "title": "Фотограф в Telegram",
+        "url": "https://t.me/soulmy_ph"
+      }
+    ],
+    "sourceLabel": "Смотреть серию"
+  },
+  {
     "id": "dreaming-and-waking",
     "title": "Во сне и наяву",
     "category": "Экскурсии",
@@ -721,7 +831,7 @@ window.PORTFOLIO_WORKS = [
   {
     "id": "salome-exter",
     "title": "«Саломея» Уайльда в сценографии Экстер",
-    "category": "Проекты",
+    "category": "Научные работы",
     "date": "2025–2026",
     "sortDate": "2025",
     "place": "Академия Штиглица",
@@ -734,8 +844,34 @@ window.PORTFOLIO_WORKS = [
       {
         "title": "О подготовке исследования",
         "url": "https://t.me/followmylifeflow/5815"
+      },
+      {
+        "title": "О курсовой работе и эскизах Экстер",
+        "url": "https://t.me/followmylifeflow/4068"
       }
-    ]
+    ],
+    "format": "Курсовая работа и доклады"
+  },
+  {
+    "id": "symphony-in-white",
+    "title": "Симфония в белом",
+    "category": "Фотосессии",
+    "format": "Портретная серия",
+    "date": "Запись от 14 декабря 2024",
+    "sortDate": "2024-12-14",
+    "place": "Фотограф — Таня",
+    "description": "Спонтанная съёмка в пустой аудитории Академии Штиглица. Название «Симфония в белом» предложила сама Ксения.",
+    "source": "https://t.me/followmylifeflow/3314",
+    "photo": "assets/works/symphony-in-white.webp",
+    "photoCaption": "Ксения в пустой аудитории Академии. Фотограф — Таня.",
+    "photoSource": "https://t.me/followmylifeflow/3314",
+    "extraSources": [
+      {
+        "title": "Серия у фотографа",
+        "url": "https://t.me/rayinthedark/4864?single"
+      }
+    ],
+    "sourceLabel": "Смотреть серию"
   },
   {
     "id": "kovchuyushchie",
@@ -840,6 +976,48 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
+    "id": "bykovo-portraits",
+    "title": "В усадьбе Быково",
+    "category": "Фотосессии",
+    "format": "Портретная серия",
+    "date": "Запись от 10 августа 2024",
+    "sortDate": "2024-08-10",
+    "place": "Фотограф — Алина",
+    "description": "Портреты в усадьбе Быково стали частью рассказа Ксении об истории дома и его владельцах.",
+    "source": "https://t.me/followmylifeflow/2879",
+    "photo": "assets/works/bykovo-portraits.webp",
+    "photoCaption": "Портрет у фасада усадьбы Быково. Фотограф — Алина.",
+    "photoSource": "https://t.me/followmylifeflow/2879",
+    "extraSources": [
+      {
+        "title": "Фотограф в Telegram",
+        "url": "https://t.me/cubitumeamuus"
+      }
+    ],
+    "sourceLabel": "Смотреть серию"
+  },
+  {
+    "id": "emily-dickinson-portraits",
+    "title": "По мотивам Эмили Дикинсон",
+    "category": "Фотосессии",
+    "format": "Портретная серия",
+    "date": "Запись от 19 июля 2024",
+    "sortDate": "2024-07-19",
+    "place": "Фотограф — Аня",
+    "description": "Стихотворение Дикинсон о лице под вуалью Ксения сопоставила с этими фотографиями. В альбоме — движение ткани и свет на траве.",
+    "source": "https://t.me/followmylifeflow/2758",
+    "photo": "assets/works/emily-dickinson-portraits.webp",
+    "photoCaption": "Кадр из серии, опубликованной со стихами Дикинсон. Фотограф — Аня.",
+    "photoSource": "https://t.me/followmylifeflow/2758",
+    "extraSources": [
+      {
+        "title": "Фотограф в Telegram",
+        "url": "https://t.me/byargentumgor"
+      }
+    ],
+    "sourceLabel": "Смотреть серию"
+  },
+  {
     "id": "thinking-and-writing",
     "title": "Видеоэссе мастерской «Мышление и письмо»",
     "category": "Проекты",
@@ -884,6 +1062,21 @@ window.PORTFOLIO_WORKS = [
     "photo": "assets/works/shtil.webp",
     "photoCaption": "Закулисье театра «Штиль». Кадр из публикации о постановке.",
     "photoSource": "https://t.me/followmylifeflow/1479",
+    "extraSources": []
+  },
+  {
+    "id": "firebird-ballets-russes",
+    "title": "«Жар-птица» и Русские балеты",
+    "category": "Научные работы",
+    "format": "Доклад на конференции",
+    "date": "Запись от 24 октября 2023",
+    "sortDate": "2023-10-24",
+    "place": "Академия Штиглица",
+    "description": "На конференции о народных преданиях и национальных мотивах в искусстве Ксения рассказала о «Жар-птице» и Русских балетах. В дневнике она собрала материалы выступления.",
+    "source": "https://t.me/followmylifeflow/1167",
+    "photo": "assets/works/firebird-ballets-russes.webp",
+    "photoCaption": "Афиша Русских балетов в подборке к выступлению.",
+    "photoSource": "https://t.me/followmylifeflow/1167",
     "extraSources": []
   },
   {
