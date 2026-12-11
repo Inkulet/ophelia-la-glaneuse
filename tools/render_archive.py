@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the public archive in index.html and its progressively enhanced data."""
+"""Rebuild both portfolio pages and the data for their detail dialogs."""
 
 import json
 from html import escape
@@ -7,11 +7,17 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-ARCHIVE_TYPES = {
-    "Проекты": "Проект", "Лекции": "Лекция", "Экскурсии": "Экскурсия", "Выставки": "Выставка",
+COLLECTIONS = {
+    "Лекции": "lectures",
+    "Выставки": "exhibitions",
+    "Научные работы": "research",
+    "Экскурсии": "tours",
+    "Фотосессии": "photoshoots",
 }
-COLLECTIONS = {"Научные работы": "research", "Фотосессии": "photoshoots"}
-WORK_TYPES = {**ARCHIVE_TYPES, "Научные работы": "Научная работа", "Фотосессии": "Фотосессия"}
+WORK_TYPES = {
+    "Лекции": "Лекция", "Выставки": "Выставка", "Научные работы": "Научная работа",
+    "Экскурсии": "Экскурсия", "Фотосессии": "Фотосессия", "Проекты": "Проект",
+}
 START = "<!-- ARCHIVE_START -->"
 END = "<!-- ARCHIVE_END -->"
 
@@ -28,14 +34,14 @@ def material_count(value):
     return f"{value} {word}"
 
 
-def card(work):
+def card(work, heading):
     category = work["category"]
     title = escape(work["title"])
     return f'''<li class="archive-item" data-category="{category}">
   <a class="work-card" data-work="{escape(work["id"])}" data-category="{category}" href="{escape(work["source"])}">
     <div class="work-cover"><img src="{escape(work["photo"])}" loading="lazy" decoding="async" width="640" height="480" alt=""></div>
     <div class="work-meta"><span class="work-category">{escape(work.get("format", WORK_TYPES[category]))}</span><span class="work-date">{escape(work["date"])}</span></div>
-    <h3 class="work-title">{title}</h3>
+    <{heading} class="work-title">{title}</{heading}>
     <p class="work-place">{escape(work["place"])}</p>
   </a>
 </li>'''
@@ -67,59 +73,33 @@ DIALOG = '''<dialog id="work-dialog" aria-labelledby="work-dialog-title">
 </dialog>'''
 
 
-def render_archive(works):
-    filters = []
-    for category in ("Все", *ARCHIVE_TYPES):
-        pressed = "true" if category == "Все" else "false"
-        filters.append(
-            f'<button type="button" class="archive-filter" data-category="{category}" '
-            f'aria-pressed="{pressed}" aria-controls="archive-grid">{category}</button>'
-        )
-    cards = "\n".join(card(work) for work in works)
-    return f'''<section id="archive" class="layout-width archive-section" aria-labelledby="archive-title">
+def render_collection(category, section_id, works, *, standalone=False):
+    heading, card_heading = ("h1", "h2") if standalone else ("h2", "h3")
+    layout = " text-collection" if section_id in {"lectures", "research", "tours"} else ""
+    cards = "\n".join(card(work, card_heading) for work in works)
+    note = ""
+    if section_id == "exhibitions":
+        note = ('\n<p class="archive-journal"><a href="https://t.me/s/followmylifeflow?q=%23Ophelia_at_the_museum">'
+                'Выставочные заметки в дневнике Ксении</a></p>')
+    return f'''<section id="{section_id}" class="layout-width archive-section{layout}" aria-labelledby="{section_id}-title">
 <div class="archive-heading">
-  <h2 id="archive-title">Архив</h2>
-  <span id="archive-count" aria-live="polite" aria-atomic="true">{material_count(len(works))}</span>
-</div>
-<div id="archive-filters" role="group" aria-label="Фильтр по виду работы" hidden>
-  {" ".join(filters)}
-</div>
-<ul id="archive-grid" class="work-grid" aria-labelledby="archive-title">
-{cards}
-</ul>
-<div class="archive-more-wrap">
-  <button type="button" id="archive-more" aria-controls="archive-grid" hidden>Показать ещё</button>
-</div>
-<p class="archive-journal"><a href="https://t.me/s/followmylifeflow?q=%23Ophelia_at_the_museum">Выставочные заметки в дневнике Ксении</a></p>
-</section>'''
-
-
-def render_collection(category, section_id, works):
-    cards = "\n".join(card(work) for work in works)
-    return f'''<section id="{section_id}" class="layout-width archive-section" aria-labelledby="{section_id}-title">
-<div class="archive-heading">
-  <h2 id="{section_id}-title">{category}</h2>
+  <{heading} id="{section_id}-title">{category}</{heading}>
   <span class="collection-count">{material_count(len(works))}</span>
 </div>
 <ul class="work-grid" aria-labelledby="{section_id}-title">
 {cards}
-</ul>
+</ul>{note}
 </section>'''
 
 
-def render(works):
-    groups = {category: [] for category in COLLECTIONS}
-    archive = []
-    for work in works:
-        category = work["category"]
-        if category in ARCHIVE_TYPES:
-            archive.append(work)
-        else:
-            groups[category].append(work)
-    sections = [render_archive(archive)]
-    for category, section_id in COLLECTIONS.items():
-        sections.append(render_collection(category, section_id, groups[category]))
-    return "\n".join([*sections, DIALOG])
+def update_page(filename, markup):
+    page = ROOT / filename
+    document = page.read_text(encoding="utf-8")
+    if document.count(START) != 1 or document.count(END) != 1:
+        raise ValueError(f"В {filename} нужна одна пара маркеров ARCHIVE_START и ARCHIVE_END")
+    before, remainder = document.split(START)
+    _, after = remainder.split(END)
+    page.write_text(before + START + "\n" + markup + "\n" + DIALOG + "\n" + END + after, encoding="utf-8")
 
 
 def main():
@@ -129,15 +109,14 @@ def main():
     if len(identifiers) != len(set(identifiers)):
         raise ValueError("Повторяющийся id в data/works.json")
 
-    index = ROOT / "index.html"
-    document = index.read_text(encoding="utf-8")
-    if document.count(START) != 1 or document.count(END) != 1:
-        raise ValueError("В index.html нужна одна пара маркеров ARCHIVE_START и ARCHIVE_END")
-    before, remainder = document.split(START)
-    _, after = remainder.split(END)
-    html = before + START + "\n" + render(works) + "\n" + END + after
+    groups = {category: [] for category in WORK_TYPES}
+    for work in works:
+        groups[work["category"]].append(work)
+    home_sections = [render_collection(category, section_id, groups[category])
+                     for category, section_id in COLLECTIONS.items()]
+    update_page("index.html", "\n".join(['<div id="archive">', *home_sections, '</div>']))
+    update_page("projects.html", render_collection("Проекты", "projects", groups["Проекты"], standalone=True))
     data_script = "window.PORTFOLIO_WORKS = " + json.dumps(works, ensure_ascii=False, indent=2) + ";\n"
-    index.write_text(html, encoding="utf-8")
     (ROOT / "portfolio-data.js").write_text(data_script, encoding="utf-8")
 
 

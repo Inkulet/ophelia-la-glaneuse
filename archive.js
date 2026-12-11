@@ -1,48 +1,4 @@
 (() => {
-  const grid = document.getElementById("archive-grid");
-  const filters = document.getElementById("archive-filters");
-  const more = document.getElementById("archive-more");
-  if (!grid || !filters || !more) return;
-
-  const items = Array.from(grid.querySelectorAll(".archive-item"));
-  const buttons = Array.from(filters.querySelectorAll("button[data-category]"));
-  const count = document.getElementById("archive-count");
-  const plural = new Intl.PluralRules("ru");
-  const forms = { one: "материал", few: "материала", many: "материалов", other: "материала" };
-  const pageSize = 9;
-  let category = "Все";
-  let limit = pageSize;
-  let matching = items;
-
-  function renderList() {
-    matching = items.filter(item => category === "Все" || item.dataset.category === category);
-    const visible = new Set(matching.slice(0, matching.length <= 12 ? matching.length : limit));
-    for (const item of items) item.hidden = !visible.has(item);
-    for (const button of buttons) {
-      button.setAttribute("aria-pressed", String(button.dataset.category === category));
-    }
-    count.textContent = matching.length + " " + forms[plural.select(matching.length)];
-    const remaining = matching.length - visible.size;
-    more.hidden = remaining === 0;
-    more.textContent = "Показать ещё " + Math.min(pageSize, remaining);
-  }
-
-  filters.addEventListener("click", event => {
-    const button = event.target.closest("button[data-category]");
-    if (!button || button.dataset.category === category) return;
-    category = button.dataset.category;
-    limit = pageSize;
-    renderList();
-  });
-  more.addEventListener("click", () => {
-    const firstNewLink = matching[limit]?.querySelector("[data-work]");
-    limit += pageSize;
-    renderList();
-    firstNewLink?.focus();
-  });
-  renderList();
-  filters.hidden = false;
-
   const dialog = document.getElementById("work-dialog");
   if (typeof dialog?.showModal !== "function" || !Array.isArray(window.PORTFOLIO_WORKS)) return;
   const works = new Map(window.PORTFOLIO_WORKS.map(work => [String(work.id), work]));
@@ -90,6 +46,14 @@
       try { id = decodeURIComponent(location.hash.slice(6)); } catch { /* Invalid fragment. */ }
     }
     const work = works.get(id);
+    if (work && !links.has(id)) {
+      const page = work.category === "Проекты" ? "projects.html" : "index.html";
+      if (!location.pathname.endsWith("/" + page) &&
+          !(page === "index.html" && location.pathname.endsWith("/"))) {
+        location.replace(page + location.hash);
+        return;
+      }
+    }
     if (work && links.has(id)) {
       if (currentId === id && dialog.open) return;
       currentId = id;
@@ -113,12 +77,6 @@
     dialog.close();
     document.documentElement.style.overflow = oldOverflow;
     if (!link) return;
-    const item = link.closest(".archive-item");
-    if (item.hidden) {
-      category = "Все";
-      limit = Math.max(pageSize, Math.ceil((items.indexOf(item) + 1) / pageSize) * pageSize);
-      renderList();
-    }
     // Let fragment navigation finish before restoring keyboard focus.
     setTimeout(() => {
       if (!dialog.open) link.focus({ preventScroll: fromCard });

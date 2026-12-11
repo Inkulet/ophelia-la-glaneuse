@@ -541,20 +541,6 @@
     "extraSources": []
   },
   {
-    "id": "city-as-character",
-    "title": "Город как персонаж",
-    "category": "Проекты",
-    "date": "Запись от 15 октября 2025",
-    "sortDate": "2025-10-15",
-    "place": "Журнал «Страницы и судьбы»",
-    "description": "В редакционную подборку Ксения включила Петербург Константина Вагинова и Лондон Вирджинии Вулф.",
-    "source": "https://t.me/followmylifeflow/4609",
-    "photo": "assets/works/city-as-character.webp",
-    "photoCaption": "Страница книжной подборки журнала «Страницы и судьбы».",
-    "photoSource": "https://t.me/followmylifeflow/4610",
-    "extraSources": []
-  },
-  {
     "id": "academy-portraits",
     "title": "Фотосерия в Академии",
     "category": "Фотосессии",
@@ -610,31 +596,13 @@
     "date": "Запись от 23 июня 2025",
     "sortDate": "2025-06-23",
     "place": "Канал «Тайник своего сердца»",
-    "description": "Третье текстовое интервью Ксении. С Валерией они обсуждали вдохновение, переплетение идей и женщин в истории искусства.",
-    "source": "https://t.me/followmylifeflow/4125",
+    "description": "В интервью Валерии Ксения рассказывает о вдохновении, переплетении идей и женщинах в истории искусства.",
+    "source": "https://t.me/teatimewithlera/6198",
     "photo": "assets/works/on-inspiration.webp",
-    "photoCaption": "Деталь картины Степана Дудника «Разговор об искусстве» из публикации об интервью.",
-    "photoSource": "https://t.me/followmylifeflow/4125",
-    "extraSources": [
-      {
-        "title": "Читать интервью",
-        "url": "https://t.me/teatimewithlera/6198"
-      }
-    ]
-  },
-  {
-    "id": "pages-and-destinies",
-    "title": "Интервью для «Страниц и судеб»",
-    "category": "Проекты",
-    "date": "Запись от 14 июня 2025",
-    "sortDate": "2025-06-14",
-    "place": "Журнал «Страницы и судьбы»",
-    "description": "Беседа с Никитой Курбетьевым об искусстве, роли женщин в культуре и музейной работе.",
-    "source": "https://t.me/followmylifeflow/4086",
-    "photo": "assets/works/pages-and-destinies.webp",
-    "photoCaption": "Обложка интервью Ксении для журнала «Страницы и судьбы».",
-    "photoSource": "https://t.me/followmylifeflow/4086",
-    "extraSources": []
+    "photoCaption": "Открытки из публикации интервью в «Тайнике своего сердца».",
+    "photoSource": "https://t.me/teatimewithlera/6198",
+    "extraSources": [],
+    "sourceLabel": "Читать интервью"
   },
   {
     "id": "three-misp-exhibitions",
@@ -720,25 +688,6 @@
     "photoCaption": "Афиша музейной встречи для детей.",
     "photoSource": "https://t.me/followmylifeflow/3829",
     "extraSources": []
-  },
-  {
-    "id": "exhibition-selections",
-    "title": "Выставочные подборки Москвы и Петербурга",
-    "category": "Проекты",
-    "date": "Февраль — март 2025",
-    "sortDate": "2025-02",
-    "place": "Журнал «Страницы и судьбы»",
-    "description": "Две подборки выставок. Для Петербурга Ксения выбрала менее известные события, а московский выпуск связала с искусством XX столетия.",
-    "source": "https://t.me/followmylifeflow/3575",
-    "photo": "assets/works/exhibition-selections.webp",
-    "photoCaption": "Петербургская выставка в карточке подборки «Страниц и судеб».",
-    "photoSource": "https://t.me/followmylifeflow/3575",
-    "extraSources": [
-      {
-        "title": "Вторая подборка",
-        "url": "https://t.me/followmylifeflow/3626"
-      }
-    ]
   },
   {
     "id": "christine-de-pizan",

@@ -283,6 +283,7 @@ h1, h2, h3, p, figure { margin: 0; }
 .author-photo figcaption { margin-top: .55rem; color: var(--muted); font: italic 500 1.1rem/1.26 var(--serif); }
 .author-copy h2 + p { font: 500 clamp(1.45rem, 1.99vw, 2.25rem)/1.17 var(--serif); }
 .author-copy p + p { margin-top: 1rem; }
+.author-links { display: flex; flex-wrap: wrap; column-gap: 1.65rem; }
 .underlined-link {
   display: inline-block;
   min-height: 2.75rem;
@@ -323,7 +324,7 @@ h1, h2, h3, p, figure { margin: 0; }
   .print-caption { margin-top: .75rem; }
   .author-inner { grid-template-columns: .8fr 1.2fr; gap: 2rem; }
 }
-@media (max-width: 55rem) {
+@media (max-width: 70rem) {
   .masthead-inner {
     grid-template-columns: 1fr auto;
     grid-template-areas: "brand theme" "nav nav";
