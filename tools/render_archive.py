@@ -92,6 +92,7 @@ def render(works):
 
 def main():
     works = json.loads((ROOT / "data/works.json").read_text(encoding="utf-8"))
+    works.sort(key=lambda work: work["sortDate"], reverse=True)
     identifiers = [work["id"] for work in works]
     if len(identifiers) != len(set(identifiers)):
         raise ValueError("Повторяющийся id в data/works.json")

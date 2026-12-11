@@ -1,80 +1,10 @@
 window.PORTFOLIO_WORKS = [
   {
-    "id": "urbi-et-orbi",
-    "title": "Urbi et Orbi. Рим барочный и Рим античный",
-    "category": "Выставки",
-    "date": "14 ноября 2026 — 14 марта 2027",
-    "place": "Манеж Малого Эрмитажа, Санкт-Петербург",
-    "description": "Ксения участвовала в подготовке выставки и монтаже графики. В дневнике она описала подбор гравюр для развески и оформление листов в рамы. Вернисаж прошёл 13 ноября.",
-    "source": "https://t.me/followmylifeflow/6069",
-    "photo": "assets/works/urbi-et-orbi.webp",
-    "photoCaption": "На вернисаже в Манеже Малого Эрмитажа, у стен с римской графикой.",
-    "photoSource": "https://t.me/followmylifeflow/6069",
-    "extraSources": [
-      {
-        "title": "Выставка на сайте Эрмитажа",
-        "url": "https://www.hermitagemuseum.org/what-s-on/Urbi_et_orbi"
-      }
-    ]
-  },
-  {
-    "id": "lions-bridge",
-    "title": "Вокруг Львиного моста",
-    "category": "Экскурсии",
-    "date": "5 июля 2025",
-    "place": "Набережная канала Грибоедова, Санкт-Петербург",
-    "description": "Первый городской маршрут Ксении связывает истории домов у канала, от казённых учреждений до квартир поэтов и актёров. На 25 июля 2026 года лекторий анонсировал ещё одну прогулку по этому маршруту, со встречей в Театральном сквере.",
-    "source": "https://t.me/followmylifeflow/4161",
-    "photo": "assets/works/lions-bridge.webp",
-    "photoCaption": "Канал Грибоедова в серии снимков с прогулки 5 июля.",
-    "photoSource": "https://t.me/followmylifeflow/4166",
-    "extraSources": [
-      {
-        "title": "Фотодневник прогулки",
-        "url": "https://t.me/followmylifeflow/4166"
-      },
-      {
-        "title": "Прогулка 25 июля 2026 года",
-        "url": "https://t.me/ccuullttuurree/755"
-      }
-    ]
-  },
-  {
-    "id": "embroiderers",
-    "title": "Художницы-вышивальщицы",
-    "category": "Лекции",
-    "date": "29 ноября 2026",
-    "place": "«Я люблю ресейл», Санкт-Петербург",
-    "description": "Как вышивка, кружево и шитьё становились языком искусства. Среди героинь лекции — художницы круга прерафаэлитов и Елена Поленова.",
-    "source": "https://t.me/followmylifeflow/6148",
-    "photo": "assets/works/embroiderers.webp",
-    "photoCaption": "Образец вышивки из подборки, которой Ксения поделилась после лекции.",
-    "photoSource": "https://t.me/followmylifeflow/6148",
-    "extraSources": [
-      {
-        "title": "Анонс площадки «Я люблю ресейл»",
-        "url": "https://t.me/r3_resaleshop/33388"
-      }
-    ]
-  },
-  {
-    "id": "petersburg-walk",
-    "title": "Петербург для гостей из-за рубежа",
-    "category": "Экскурсии",
-    "date": "5 декабря 2026",
-    "place": "Санкт-Петербург",
-    "description": "Городской маршрут от Исаакиевского собора через набережную Мойки к Михайловскому замку и Мозаичному дворику.",
-    "source": "https://t.me/followmylifeflow/6189",
-    "photo": "assets/works/petersburg-walk.webp",
-    "photoCaption": "Михайловский замок — одна из остановок маршрута. Архивный снимок графики в его залах, февраль 2025 года.",
-    "photoSource": "https://t.me/followmylifeflow/3478",
-    "extraSources": []
-  },
-  {
     "id": "animals-in-art",
     "title": "В ответе за тех, кого нарисовали",
     "category": "Лекции",
     "date": "8 декабря 2026",
+    "sortDate": "2026-12-08",
     "place": "Кафе ohaüs, Санкт-Петербург",
     "description": "Благотворительная лекция о питомцах художниц и художников вместе с лекторием «формат//культкод» и волонтёрами «Собака и человек».",
     "source": "https://t.me/followmylifeflow/6178",
@@ -89,10 +19,44 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
+    "id": "petersburg-walk",
+    "title": "Петербург для гостей из-за рубежа",
+    "category": "Экскурсии",
+    "date": "5 декабря 2026",
+    "sortDate": "2026-12-05",
+    "place": "Санкт-Петербург",
+    "description": "Городской маршрут от Исаакиевского собора через набережную Мойки к Михайловскому замку и Мозаичному дворику.",
+    "source": "https://t.me/followmylifeflow/6189",
+    "photo": "assets/works/petersburg-walk.webp",
+    "photoCaption": "Михайловский замок — одна из остановок маршрута. Архивный снимок графики в его залах, февраль 2025 года.",
+    "photoSource": "https://t.me/followmylifeflow/3478",
+    "extraSources": []
+  },
+  {
+    "id": "embroiderers",
+    "title": "Художницы-вышивальщицы",
+    "category": "Лекции",
+    "date": "29 ноября 2026",
+    "sortDate": "2026-11-29",
+    "place": "«Я люблю ресейл», Санкт-Петербург",
+    "description": "Как вышивка, кружево и шитьё становились языком искусства. Среди героинь лекции — художницы круга прерафаэлитов и Елена Поленова.",
+    "source": "https://t.me/followmylifeflow/6148",
+    "photo": "assets/works/embroiderers.webp",
+    "photoCaption": "Образец вышивки из подборки, которой Ксения поделилась после лекции.",
+    "photoSource": "https://t.me/followmylifeflow/6148",
+    "extraSources": [
+      {
+        "title": "Анонс площадки «Я люблю ресейл»",
+        "url": "https://t.me/r3_resaleshop/33388"
+      }
+    ]
+  },
+  {
     "id": "morning-rituals",
     "title": "Утренние ритуалы. Арт-бранч",
     "category": "Лекции",
     "date": "27 ноября 2026",
+    "sortDate": "2026-11-27",
     "place": "«Артбит», Санкт-Петербург",
     "description": "Разговор о женском распорядке дня и праве распоряжаться собственным временем через историю искусства. В программе весенней встречи 10 мая 2026 года — разговор об утреннем уединении и завтрак из сезонных продуктов.",
     "source": "https://t.me/followmylifeflow/6132",
@@ -111,41 +75,30 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
-    "id": "salome-exter",
-    "title": "«Саломея» Уайльда в сценографии Экстер",
-    "category": "Проекты",
-    "date": "2025–2026",
-    "place": "Академия Штиглица",
-    "description": "Исследование эскизов к постановке Таирова. Ксения проследила, как ритм текста и значение цвета у Уайльда переходят в оформление сцены.",
-    "source": "https://t.me/followmylifeflow/6099",
-    "photo": "assets/works/salome-exter.webp",
-    "photoCaption": "Материалы конференции Академии Штиглица об искусстве и литературе.",
-    "photoSource": "https://t.me/followmylifeflow/6099",
+    "id": "urbi-et-orbi",
+    "title": "Urbi et Orbi. Рим барочный и Рим античный",
+    "category": "Выставки",
+    "date": "14 ноября 2026 — 14 марта 2027",
+    "sortDate": "2026-11-14",
+    "place": "Манеж Малого Эрмитажа, Санкт-Петербург",
+    "description": "Ксения участвовала в подготовке выставки и монтаже графики. В дневнике она описала подбор гравюр для развески и оформление листов в рамы. Вернисаж прошёл 13 ноября.",
+    "source": "https://t.me/followmylifeflow/6069",
+    "photo": "assets/works/urbi-et-orbi.webp",
+    "photoCaption": "На вернисаже в Манеже Малого Эрмитажа, у стен с римской графикой.",
+    "photoSource": "https://t.me/followmylifeflow/6069",
     "extraSources": [
       {
-        "title": "О подготовке исследования",
-        "url": "https://t.me/followmylifeflow/5815"
+        "title": "Выставка на сайте Эрмитажа",
+        "url": "https://www.hermitagemuseum.org/what-s-on/Urbi_et_orbi"
       }
     ]
-  },
-  {
-    "id": "through-a-fan",
-    "title": "Унесённые взмахом. Как веер режиссировал историю портрета",
-    "category": "Лекции",
-    "date": "30 октября 2026",
-    "place": "Дом культуры «Веер», Санкт-Петербург",
-    "description": "Лекция для гостей фэшн-маркета о том, как менялись облик и общественное положение женщины и как об этом рассказывали сами художницы.",
-    "source": "https://t.me/followmylifeflow/6024",
-    "photo": "assets/works/through-a-fan.webp",
-    "photoCaption": "Расписные веера из материалов лекции.",
-    "photoSource": "https://t.me/followmylifeflow/6024",
-    "extraSources": []
   },
   {
     "id": "fear-in-art",
     "title": "Страшное в искусстве",
     "category": "Лекции",
     "date": "31 октября 2026",
+    "sortDate": "2026-10-31",
     "place": "«Свой круг», Санкт-Петербург",
     "description": "Разговор о притягательности пугающих образов, совместная работа с бумажными фигурами и театр теней.",
     "source": "https://t.me/followmylifeflow/6008",
@@ -160,28 +113,25 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
-    "id": "gerasimov",
-    "title": "Между явлением и исчезновением. Графика Евгения Герасимова",
-    "category": "Выставки",
-    "date": "21 октября — 30 ноября 2026",
-    "place": "Фойе Эрмитажного театра, Санкт-Петербург",
-    "description": "Участие в подготовке выставки художника-реставратора. Ксения оформляла графические листы в рамы перед развеской. Вернисаж состоялся 20 октября.",
-    "source": "https://t.me/followmylifeflow/6005",
-    "photo": "assets/works/gerasimov.webp",
-    "photoCaption": "Графика Евгения Герасимова в фойе Эрмитажного театра.",
-    "photoSource": "https://t.me/followmylifeflow/6005",
-    "extraSources": [
-      {
-        "title": "Выставка на сайте Эрмитажа",
-        "url": "https://www.hermitagemuseum.org/what-s-on/gerasimov"
-      }
-    ]
+    "id": "through-a-fan",
+    "title": "Унесённые взмахом. Как веер режиссировал историю портрета",
+    "category": "Лекции",
+    "date": "30 октября 2026",
+    "sortDate": "2026-10-30",
+    "place": "Дом культуры «Веер», Санкт-Петербург",
+    "description": "Лекция для гостей фэшн-маркета о том, как менялись облик и общественное положение женщины и как об этом рассказывали сами художницы.",
+    "source": "https://t.me/followmylifeflow/6024",
+    "photo": "assets/works/through-a-fan.webp",
+    "photoCaption": "Расписные веера из материалов лекции.",
+    "photoSource": "https://t.me/followmylifeflow/6024",
+    "extraSources": []
   },
   {
     "id": "soviet-mosaics",
     "title": "Собрано в СССР. Искусство мозаики как главный конструктор эпохи",
     "category": "Лекции",
     "date": "25 октября 2026",
+    "sortDate": "2026-10-25",
     "place": "Утопист, Санкт-Петербург",
     "description": "Лекция о советском монументальном искусстве, городской среде и мозаиках, которые Ксения встречала в Сургуте и Камне-на-Оби.",
     "source": "https://t.me/followmylifeflow/5994",
@@ -196,10 +146,30 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
+    "id": "gerasimov",
+    "title": "Между явлением и исчезновением. Графика Евгения Герасимова",
+    "category": "Выставки",
+    "date": "21 октября — 30 ноября 2026",
+    "sortDate": "2026-10-21",
+    "place": "Фойе Эрмитажного театра, Санкт-Петербург",
+    "description": "Участие в подготовке выставки художника-реставратора. Ксения оформляла графические листы в рамы перед развеской. Вернисаж состоялся 20 октября.",
+    "source": "https://t.me/followmylifeflow/6005",
+    "photo": "assets/works/gerasimov.webp",
+    "photoCaption": "Графика Евгения Герасимова в фойе Эрмитажного театра.",
+    "photoSource": "https://t.me/followmylifeflow/6005",
+    "extraSources": [
+      {
+        "title": "Выставка на сайте Эрмитажа",
+        "url": "https://www.hermitagemuseum.org/what-s-on/gerasimov"
+      }
+    ]
+  },
+  {
     "id": "bread-in-art",
     "title": "Хлеб в живописи и графике",
     "category": "Лекции",
     "date": "24 сентября 2026",
+    "sortDate": "2026-09-24",
     "place": "Буше на улице Льва Толстого, Санкт-Петербург",
     "description": "Лекция об изображениях хлеба от древних фресок до поп-арта и о том, как через них менялся взгляд на труд и повседневность.",
     "source": "https://t.me/followmylifeflow/5968",
@@ -218,6 +188,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Взгляд сквозь зеркало. Ретроспектива женского автопортрета",
     "category": "Лекции",
     "date": "7 июля 2026",
+    "sortDate": "2026-07-07",
     "place": "Лекторий «формат//культкод», Санкт-Петербург",
     "description": "По программе лектория Ксения готовила разговор о женском автопортрете разных эпох. В центре лекции — решения художниц, которые через собственный образ говорили о независимости, профессии и праве на творчество.",
     "source": "https://t.me/ccuullttuurree/731",
@@ -231,6 +202,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Уильям Моррис для зина Heritage",
     "category": "Проекты",
     "date": "Июнь 2026",
+    "sortDate": "2026-06",
     "place": "Sillage",
     "description": "Статья для коллективного бумажного зина о викторианском текстиле, Уильяме Моррисе и происхождении его цветочных узоров.",
     "source": "https://t.me/followmylifeflow/5705",
@@ -249,6 +221,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Собирательницы. Как женщины управляли арт-рынком",
     "category": "Лекции",
     "date": "24 мая 2026",
+    "sortDate": "2026-05-24",
     "place": "Формат//Культкод, Санкт-Петербург",
     "description": "Лекция о коллекционерках, меценатках и основательницах музеев. Среди героинь — Надежда Добычина, Мария Тенишева и Изабелла Стюарт Гарднер.",
     "source": "https://t.me/followmylifeflow/5611",
@@ -262,6 +235,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Культкод о культкоде",
     "category": "Проекты",
     "date": "3 мая 2026",
+    "sortDate": "2026-05-03",
     "place": "Лекторий «формат//культкод», Санкт-Петербург",
     "description": "По программе лектория Ксения и Соня, культуролог и основательница «формат//культкод», приглашали на совместную дискуссию о культурных кодах. Как зритель узнаёт знакомые жесты и сюжеты в иконах, рекламе и мемах?",
     "source": "https://t.me/ccuullttuurree/547",
@@ -271,28 +245,11 @@ window.PORTFOLIO_WORKS = [
     "extraSources": []
   },
   {
-    "id": "russian-ballet",
-    "title": "Первая позиция. Русский балет",
-    "category": "Экскурсии",
-    "date": "Весна 2023",
-    "place": "ЦВЗ «Манеж», Санкт-Петербург",
-    "description": "Здесь Ксения начинала волонтёром и впервые проводила экскурсии. Выставка рассказывала об истории балета в России.",
-    "source": "https://t.me/followmylifeflow/5477",
-    "photo": "assets/works/russian-ballet.webp",
-    "photoCaption": "Балет в Манеже. Коллаж из дневника Ксении.",
-    "photoSource": "https://t.me/followmylifeflow/5477",
-    "extraSources": [
-      {
-        "title": "Страница выставки в Манеже",
-        "url": "https://manege.spb.ru/events/10953/"
-      }
-    ]
-  },
-  {
     "id": "women-impressionists",
     "title": "Право на впечатление. Женские имена импрессионизма",
     "category": "Лекции",
     "date": "22 апреля 2026",
+    "sortDate": "2026-04-22",
     "place": "Лекторий «формат//культкод», Санкт-Петербург",
     "description": "По программе лектория Ксения приглашала проследить историю импрессионизма через работы художниц. Среди героинь — Берта Моризо, Мэри Кассат, Мари Бракмон и Ева Гонсалес.",
     "source": "https://t.me/ccuullttuurree/489",
@@ -306,6 +263,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Между авангардом и соцреализмом. Невидимое искусство модернизма",
     "category": "Лекции",
     "date": "14 апреля 2026",
+    "sortDate": "2026-04-14",
     "place": "Лекторий «формат//культкод», Санкт-Петербург",
     "description": "По программе лектория Ксения готовила лекцию о живописи между двумя эпохами. Среди источников — дневник Антонины Софроновой, в котором художница размышляла о поиске собственного языка.",
     "source": "https://t.me/ccuullttuurree/437",
@@ -319,6 +277,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Александра Экстер. Театр, сценография, костюм",
     "category": "Лекции",
     "date": "4 апреля 2026",
+    "sortDate": "2026-04-04",
     "place": "Формат//Культкод",
     "description": "Лекция о том, как Александра Экстер работала со сценой и одеждой, и как эти занятия пересекались в её искусстве.",
     "source": "https://t.me/followmylifeflow/5425",
@@ -337,28 +296,11 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
-    "id": "benois-tenisheva",
-    "title": "Александр Бенуа и коллекция Марии Тенишевой",
-    "category": "Проекты",
-    "date": "Ноябрь 2025 — март 2026",
-    "place": "Союз художников и Академия Штиглица, Санкт-Петербург",
-    "description": "Исследование коллекции рисунков и акварелей княгини. Ксения представила его 15 ноября в Союзе художников и 20 марта на Месмахеровских чтениях.",
-    "source": "https://t.me/followmylifeflow/5374",
-    "photo": "assets/works/benois-tenisheva.webp",
-    "photoCaption": "Выступление Ксении на Месмахеровских чтениях.",
-    "photoSource": "https://t.me/followmylifeflow/5374",
-    "extraSources": [
-      {
-        "title": "О первом выступлении",
-        "url": "https://t.me/followmylifeflow/4752"
-      }
-    ]
-  },
-  {
     "id": "preraphaelite-sisterhood",
     "title": "Прерафаэлитское сестринство",
     "category": "Лекции",
     "date": "21 марта 2026",
+    "sortDate": "2026-03-21",
     "place": "Формат//Культкод, Санкт-Петербург",
     "description": "Рассказ о художницах, поэтессах и мастерицах круга прерафаэлитов — о Джейн и Мэй Моррис, Кристине Россетти и других.",
     "source": "https://t.me/followmylifeflow/5353",
@@ -381,6 +323,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Архив женских имён",
     "category": "Проекты",
     "date": "8 марта 2026",
+    "sortDate": "2026-03-08",
     "place": "Онлайн",
     "description": "Совместный цифровой проект о женщинах в науке, искусстве и общественной жизни. В первой версии — пятьдесят биографий из восьми областей.",
     "source": "https://t.me/followmylifeflow/5320",
@@ -395,28 +338,11 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
-    "id": "two-hundred-fifty-names",
-    "title": "250 женских имён",
-    "category": "Проекты",
-    "date": "8 марта 2025",
-    "place": "Петроградская сторона, Санкт-Петербург",
-    "description": "Ксения и её друзья раздавали прохожим имена женщин, внесших вклад в науку и искусство. Для канала она записала аудиочтение списка.",
-    "source": "https://t.me/followmylifeflow/5318",
-    "photo": "assets/works/two-hundred-fifty-names.webp",
-    "photoCaption": "Бумажные полоски с именами участницы проекта подготовили для прохожих.",
-    "photoSource": "https://t.me/followmylifeflow/5318",
-    "extraSources": [
-      {
-        "title": "Аудиозапись проекта",
-        "url": "https://t.me/followmylifeflow/3637"
-      }
-    ]
-  },
-  {
     "id": "ellet",
     "title": "Перевод книги Элизабет Эллет",
     "category": "Проекты",
     "date": "Март 2026 · начало работы",
+    "sortDate": "2026-03",
     "place": "Академия Штиглица",
     "description": "Для дипломного перевода Ксения выбрала исторический труд Women Artists in All Ages and Countries, опубликованный в 1859 году.",
     "source": "https://t.me/followmylifeflow/5309",
@@ -430,6 +356,7 @@ window.PORTFOLIO_WORKS = [
     "title": "La Glaneuse Meeting. Разговор о коллекциях",
     "category": "Проекты",
     "date": "22 февраля 2026",
+    "sortDate": "2026-02-22",
     "place": "Collective Coffee",
     "description": "Ксения провела встречу англоязычного разговорного клуба о личных коллекциях, букинистике и воспоминаниях, связанных с вещами.",
     "source": "https://t.me/followmylifeflow/5235",
@@ -443,6 +370,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Анатомия бумажного сердца",
     "category": "Лекции",
     "date": "14 февраля 2026 · анонс",
+    "sortDate": "2026-02-14",
     "place": "Формат//Культкод, Санкт-Петербург",
     "description": "Лекция об истории валентинок — от средневековых любовных посланий до викторианских открыток, тиражных и сделанных вручную.",
     "source": "https://t.me/followmylifeflow/5103",
@@ -457,23 +385,11 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
-    "id": "briullov",
-    "title": "Вдохновлённые Брюлловым",
-    "category": "Проекты",
-    "date": "Декабрь 2025",
-    "place": "Русский музей и Академия Штиглица",
-    "description": "Ксения участвовала в видеопроекте как модель. Для съёмки студенты воссоздали костюмы с картин и акварелей Карла Брюллова.",
-    "source": "https://t.me/followmylifeflow/4896",
-    "photo": "assets/works/briullov.webp",
-    "photoCaption": "Подготовка костюма к съёмкам проекта о Брюллове.",
-    "photoSource": "https://t.me/followmylifeflow/4896",
-    "extraSources": []
-  },
-  {
     "id": "hamlet",
     "title": "Интерьер в «Гамлете» Козинцева",
     "category": "Проекты",
     "date": "5 декабря 2025",
+    "sortDate": "2025-12-05",
     "place": "Академия Штиглица",
     "description": "На семинаре по интерьеру Ксения представила исследование экранного Эльсинора в фильме Григория Козинцева.",
     "source": "https://t.me/followmylifeflow/4811",
@@ -483,10 +399,25 @@ window.PORTFOLIO_WORKS = [
     "extraSources": []
   },
   {
+    "id": "briullov",
+    "title": "Вдохновлённые Брюлловым",
+    "category": "Проекты",
+    "date": "Декабрь 2025",
+    "sortDate": "2025-12",
+    "place": "Русский музей и Академия Штиглица",
+    "description": "Ксения участвовала в видеопроекте как модель. Для съёмки студенты воссоздали костюмы с картин и акварелей Карла Брюллова.",
+    "source": "https://t.me/followmylifeflow/4896",
+    "photo": "assets/works/briullov.webp",
+    "photoCaption": "Подготовка костюма к съёмкам проекта о Брюллове.",
+    "photoSource": "https://t.me/followmylifeflow/4896",
+    "extraSources": []
+  },
+  {
     "id": "fragments-of-eras",
     "title": "Фрагменты эпох",
     "category": "Экскурсии",
     "date": "9 ноября 2025",
+    "sortDate": "2025-11-09",
     "place": "Музей искусства Санкт-Петербурга XX–XXI веков",
     "description": "Экскурсия по коллекции МИСП. Ксения прослеживает образы и темы петербургского искусства от второй половины XX века до начала XXI века.",
     "source": "https://mispxx-xxi.ru/education/ekskursiya-po-vystavke-fragm9enty-epokh-iz-kollektsii-misp/",
@@ -496,10 +427,30 @@ window.PORTFOLIO_WORKS = [
     "extraSources": []
   },
   {
+    "id": "benois-tenisheva",
+    "title": "Александр Бенуа и коллекция Марии Тенишевой",
+    "category": "Проекты",
+    "date": "Ноябрь 2025 — март 2026",
+    "sortDate": "2025-11",
+    "place": "Союз художников и Академия Штиглица, Санкт-Петербург",
+    "description": "Исследование коллекции рисунков и акварелей княгини. Ксения представила его 15 ноября в Союзе художников и 20 марта на Месмахеровских чтениях.",
+    "source": "https://t.me/followmylifeflow/5374",
+    "photo": "assets/works/benois-tenisheva.webp",
+    "photoCaption": "Выступление Ксении на Месмахеровских чтениях.",
+    "photoSource": "https://t.me/followmylifeflow/5374",
+    "extraSources": [
+      {
+        "title": "О первом выступлении",
+        "url": "https://t.me/followmylifeflow/4752"
+      }
+    ]
+  },
+  {
     "id": "city-as-character",
     "title": "Город как персонаж",
     "category": "Проекты",
     "date": "Запись от 15 октября 2025",
+    "sortDate": "2025-10-15",
     "place": "Журнал «Страницы и судьбы»",
     "description": "В редакционную подборку Ксения включила Петербург Константина Вагинова и Лондон Вирджинии Вулф.",
     "source": "https://t.me/followmylifeflow/4609",
@@ -513,6 +464,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Фотосерия в Академии",
     "category": "Проекты",
     "date": "Запись от 12 сентября 2025",
+    "sortDate": "2025-09-12",
     "place": "Академия Штиглица",
     "description": "Съёмка Ксении в Академии. Фотограф — Полина (@pollilna).",
     "source": "https://t.me/followmylifeflow/4463",
@@ -526,6 +478,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Выставочный Петербург. Выбор Академии",
     "category": "Проекты",
     "date": "Запись от 8 сентября 2025",
+    "sortDate": "2025-09-08",
     "place": "Выставочный отдел Академии Штиглица",
     "description": "Ксения составила подборку выставок для читателей выставочного отдела Академии.",
     "source": "https://t.me/followmylifeflow/4451",
@@ -535,10 +488,34 @@ window.PORTFOLIO_WORKS = [
     "extraSources": []
   },
   {
+    "id": "lions-bridge",
+    "title": "Вокруг Львиного моста",
+    "category": "Экскурсии",
+    "date": "5 июля 2025",
+    "sortDate": "2025-07-05",
+    "place": "Набережная канала Грибоедова, Санкт-Петербург",
+    "description": "Первый городской маршрут Ксении связывает истории домов у канала, от казённых учреждений до квартир поэтов и актёров. На 25 июля 2026 года лекторий анонсировал ещё одну прогулку по этому маршруту, со встречей в Театральном сквере.",
+    "source": "https://t.me/followmylifeflow/4161",
+    "photo": "assets/works/lions-bridge.webp",
+    "photoCaption": "Канал Грибоедова в серии снимков с прогулки 5 июля.",
+    "photoSource": "https://t.me/followmylifeflow/4166",
+    "extraSources": [
+      {
+        "title": "Фотодневник прогулки",
+        "url": "https://t.me/followmylifeflow/4166"
+      },
+      {
+        "title": "Прогулка 25 июля 2026 года",
+        "url": "https://t.me/ccuullttuurree/755"
+      }
+    ]
+  },
+  {
     "id": "light-between-worlds",
     "title": "Свет между мирами",
     "category": "Экскурсии",
     "date": "Июль 2025",
+    "sortDate": "2025-07",
     "place": "Музей «Новый Иерусалим», Истра",
     "description": "Экскурсии по выставке советского модернизма. В ней соединились собрание музея и коллекция из Нукуса.",
     "source": "https://t.me/followmylifeflow/4217",
@@ -557,6 +534,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Разговор о вдохновении и женщинах в искусстве",
     "category": "Проекты",
     "date": "Запись от 23 июня 2025",
+    "sortDate": "2025-06-23",
     "place": "Канал «Тайник своего сердца»",
     "description": "Третье текстовое интервью Ксении. С Валерией они обсуждали вдохновение, переплетение идей и женщин в истории искусства.",
     "source": "https://t.me/followmylifeflow/4125",
@@ -575,6 +553,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Интервью для «Страниц и судеб»",
     "category": "Проекты",
     "date": "Запись от 14 июня 2025",
+    "sortDate": "2025-06-14",
     "place": "Журнал «Страницы и судьбы»",
     "description": "Беседа с Никитой Курбетьевым об искусстве, роли женщин в культуре и музейной работе.",
     "source": "https://t.me/followmylifeflow/4086",
@@ -588,6 +567,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Три выставки МИСП",
     "category": "Экскурсии",
     "date": "14 июня 2025",
+    "sortDate": "2025-06-14",
     "place": "Музей искусства Санкт-Петербурга XX–XXI веков",
     "description": "Авторская экскурсия объединила литографии Виктора Вильнера, керамику Маргариты Соловьёвой-Ефимовой и произведения Марии Кулагиной.",
     "source": "https://t.me/followmylifeflow/4081",
@@ -606,6 +586,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Ночь музеев в МИСП",
     "category": "Экскурсии",
     "date": "17–18 мая 2025",
+    "sortDate": "2025-05-17",
     "place": "Музей искусства Санкт-Петербурга XX–XXI веков",
     "description": "За Ночь музеев Ксения провела пять экскурсий для более чем семидесяти участников.",
     "source": "https://t.me/followmylifeflow/3929",
@@ -624,6 +605,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Ophelia la glaneuse. Собирательница",
     "category": "Проекты",
     "date": "Запись от 6 мая 2025",
+    "sortDate": "2025-05-06",
     "place": "Авторский канал",
     "description": "Мини-фильм и текст о собирательстве и о новом названии канала, которое Ксения нашла благодаря фильму Аньес Варда.",
     "source": "https://t.me/followmylifeflow/3911",
@@ -633,10 +615,25 @@ window.PORTFOLIO_WORKS = [
     "extraSources": []
   },
   {
+    "id": "dreaming-and-waking",
+    "title": "Во сне и наяву",
+    "category": "Экскурсии",
+    "date": "19 апреля 2025",
+    "sortDate": "2025-04-19",
+    "place": "Музей искусства Санкт-Петербурга XX–XXI веков",
+    "description": "Детская арт-медиация о фантастических городах и их жителях в работах Маргариты Соловьёвой-Ефимовой и Виктора Вильнера.",
+    "source": "https://t.me/followmylifeflow/3829",
+    "photo": "assets/works/dreaming-and-waking.webp",
+    "photoCaption": "Афиша музейной встречи для детей.",
+    "photoSource": "https://t.me/followmylifeflow/3829",
+    "extraSources": []
+  },
+  {
     "id": "hydra",
     "title": "Экосистемы. Заметка о HYDRA",
     "category": "Проекты",
     "date": "Запись от 17 апреля 2025",
+    "sortDate": "2025-04-17",
     "place": "Выставочный отдел Академии Штиглица",
     "description": "Ксения подготовила текст о медиаискусстве и экологической тревожности для исследовательской серии выставочного отдела.",
     "source": "https://t.me/followmylifeflow/3831",
@@ -651,16 +648,36 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
-    "id": "dreaming-and-waking",
-    "title": "Во сне и наяву",
-    "category": "Экскурсии",
-    "date": "19 апреля 2025",
-    "place": "Музей искусства Санкт-Петербурга XX–XXI веков",
-    "description": "Детская арт-медиация о фантастических городах и их жителях в работах Маргариты Соловьёвой-Ефимовой и Виктора Вильнера.",
-    "source": "https://t.me/followmylifeflow/3829",
-    "photo": "assets/works/dreaming-and-waking.webp",
-    "photoCaption": "Афиша музейной встречи для детей.",
-    "photoSource": "https://t.me/followmylifeflow/3829",
+    "id": "two-hundred-fifty-names",
+    "title": "250 женских имён",
+    "category": "Проекты",
+    "date": "8 марта 2025",
+    "sortDate": "2025-03-08",
+    "place": "Петроградская сторона, Санкт-Петербург",
+    "description": "Ксения и её друзья раздавали прохожим имена женщин, внесших вклад в науку и искусство. Для канала она записала аудиочтение списка.",
+    "source": "https://t.me/followmylifeflow/5318",
+    "photo": "assets/works/two-hundred-fifty-names.webp",
+    "photoCaption": "Бумажные полоски с именами участницы проекта подготовили для прохожих.",
+    "photoSource": "https://t.me/followmylifeflow/5318",
+    "extraSources": [
+      {
+        "title": "Аудиозапись проекта",
+        "url": "https://t.me/followmylifeflow/3637"
+      }
+    ]
+  },
+  {
+    "id": "christine-de-pizan",
+    "title": "Кристина Пизанская. Портрет писательницы",
+    "category": "Проекты",
+    "date": "Запись от 20 февраля 2025",
+    "sortDate": "2025-02-20",
+    "place": "Онлайн",
+    "description": "В совместном материале с Дианой Ксения разобрала изображения Кристины Пизанской за письменным столом и иллюстрации к её манускриптам.",
+    "source": "https://t.me/followmylifeflow/3558",
+    "photo": "assets/works/christine-de-pizan.webp",
+    "photoCaption": "Кристина Пизанская за работой. Книжная миниатюра из публикации.",
+    "photoSource": "https://t.me/followmylifeflow/3558",
     "extraSources": []
   },
   {
@@ -668,6 +685,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Выставочные подборки Москвы и Петербурга",
     "category": "Проекты",
     "date": "Февраль — март 2025",
+    "sortDate": "2025-02",
     "place": "Журнал «Страницы и судьбы»",
     "description": "Две подборки выставок. Для Петербурга Ксения выбрала менее известные события, а московский выпуск связала с искусством XX столетия.",
     "source": "https://t.me/followmylifeflow/3575",
@@ -682,23 +700,11 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
-    "id": "christine-de-pizan",
-    "title": "Кристина Пизанская. Портрет писательницы",
-    "category": "Проекты",
-    "date": "Запись от 20 февраля 2025",
-    "place": "Онлайн",
-    "description": "В совместном материале с Дианой Ксения разобрала изображения Кристины Пизанской за письменным столом и иллюстрации к её манускриптам.",
-    "source": "https://t.me/followmylifeflow/3558",
-    "photo": "assets/works/christine-de-pizan.webp",
-    "photoCaption": "Кристина Пизанская за работой. Книжная миниатюра из публикации.",
-    "photoSource": "https://t.me/followmylifeflow/3558",
-    "extraSources": []
-  },
-  {
     "id": "animalistika",
     "title": "Анималистика. И в шутку, и всерьёз",
     "category": "Экскурсии",
     "date": "Февраль — 9 марта 2025",
+    "sortDate": "2025-02",
     "place": "Музей искусства Санкт-Петербурга XX–XXI веков",
     "description": "Экскурсии Ксении о том, что портреты животных могут рассказать о человеке и времени, в котором он живёт.",
     "source": "https://t.me/followmylifeflow/3556",
@@ -713,10 +719,30 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
+    "id": "salome-exter",
+    "title": "«Саломея» Уайльда в сценографии Экстер",
+    "category": "Проекты",
+    "date": "2025–2026",
+    "sortDate": "2025",
+    "place": "Академия Штиглица",
+    "description": "Исследование эскизов к постановке Таирова. Ксения проследила, как ритм текста и значение цвета у Уайльда переходят в оформление сцены.",
+    "source": "https://t.me/followmylifeflow/6099",
+    "photo": "assets/works/salome-exter.webp",
+    "photoCaption": "Материалы конференции Академии Штиглица об искусстве и литературе.",
+    "photoSource": "https://t.me/followmylifeflow/6099",
+    "extraSources": [
+      {
+        "title": "О подготовке исследования",
+        "url": "https://t.me/followmylifeflow/5815"
+      }
+    ]
+  },
+  {
     "id": "kovchuyushchie",
     "title": "Ко(в)чующие",
     "category": "Выставки",
     "date": "19–25 ноября 2024",
+    "sortDate": "2024-11-19",
     "place": "Академия Штиглица, Санкт-Петербург",
     "description": "Ксения предложила идею проекта о творческой среде Академии и работала в кураторской группе. Она написала кураторский текст и провела арт-медиацию на открытии 19 ноября.",
     "source": "https://t.me/followmylifeflow/3256",
@@ -739,6 +765,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Коллекция Николая и Георгия Ботка. Два поколения собирателей",
     "category": "Экскурсии",
     "date": "Октябрь — ноябрь 2024",
+    "sortDate": "2024-10",
     "place": "Музей искусства Санкт-Петербурга XX–XXI веков",
     "description": "31 октября Ксения провела свою первую экскурсию в МИСП. Выставка знакомила посетителей с частным собранием произведений искусства.",
     "source": "https://t.me/followmylifeflow/3192",
@@ -757,6 +784,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Полихром",
     "category": "Экскурсии",
     "date": "Сентябрь 2024",
+    "sortDate": "2024-09",
     "place": "Академия Штиглица",
     "description": "Экскурсии по выставке русских и зарубежных акварелистов в Центральном выставочном зале Академии.",
     "source": "https://t.me/followmylifeflow/3108",
@@ -770,6 +798,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Пушкинская-10. Ковчег XXI века",
     "category": "Выставки",
     "date": "Сентябрь 2024",
+    "sortDate": "2024-09",
     "place": "ЦВЗ «Манеж», Санкт-Петербург",
     "description": "Работа с посетителями выставки об истории арт-центра «Пушкинская-10» и его художниках.",
     "source": "https://t.me/followmylifeflow/3017",
@@ -788,28 +817,11 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
-    "id": "nn-in-the-manege",
-    "title": "Н.Н. Живопись и графика из коллекции МИСП",
-    "category": "Выставки",
-    "date": "1 сентября 2022",
-    "place": "ЦВЗ «Манеж», Санкт-Петербург",
-    "description": "Одна из первых волонтёрских смен Ксении в Манеже. Об этом опыте она рассказала, сопоставив выставки трёх сентябрей.",
-    "source": "https://t.me/followmylifeflow/2971",
-    "photo": "assets/works/nn-in-the-manege.webp",
-    "photoCaption": "Сентябрь 2022 года. Кадр из альбома Ксении о трёх выставках Манежа.",
-    "photoSource": "https://t.me/followmylifeflow/2971",
-    "extraSources": [
-      {
-        "title": "Страница выставки в Манеже",
-        "url": "https://manege.spb.ru/events/vystavochnyj-proekt-n-n/"
-      }
-    ]
-  },
-  {
     "id": "invisible-and-free",
     "title": "Невидимы и свободны",
     "category": "Экскурсии",
     "date": "15 августа 2024",
+    "sortDate": "2024-08-15",
     "place": "Музей «Новый Иерусалим», Истра",
     "description": "Первая экскурсия Ксении по выставке советского модернизма из коллекции музея.",
     "source": "https://t.me/followmylifeflow/2902",
@@ -832,6 +844,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Видеоэссе мастерской «Мышление и письмо»",
     "category": "Проекты",
     "date": "Лето 2024",
+    "sortDate": "2024-06",
     "place": "Летняя школа на Волге",
     "description": "В мастерской Ксения работала над видеоэссе и опубликовала отрывок пробного монтажа.",
     "source": "https://t.me/followmylifeflow/2868",
@@ -845,6 +858,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Добрый человек из Сычуани",
     "category": "Проекты",
     "date": "19 апреля 2024 · премьера",
+    "sortDate": "2024-04-19",
     "place": "Театр «Штиль», Академия Штиглица",
     "description": "Ксения сыграла Шен Де в спектакле студенческого театра по пьесе Бертольта Брехта. Второй показ состоялся 27 апреля.",
     "source": "https://t.me/followmylifeflow/2377",
@@ -863,6 +877,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Студенческий театр «Штиль»",
     "category": "Проекты",
     "date": "Декабрь 2023",
+    "sortDate": "2023-12",
     "place": "Академия Штиглица",
     "description": "Ксения играла в студенческом театре. В декабре труппа начала рассказывать о репетициях и закулисье своей постановки.",
     "source": "https://t.me/followmylifeflow/1478",
@@ -876,6 +891,7 @@ window.PORTFOLIO_WORKS = [
     "title": "Сопряжение форм. Русская скульптура. XX век",
     "category": "Экскурсии",
     "date": "Октябрь — декабрь 2023",
+    "sortDate": "2023-10",
     "place": "ЦВЗ «Манеж», Санкт-Петербург",
     "description": "Ксения проводила экскурсии о русской скульптуре XX века, влиянии кино и темах советских скульпторов. К завершению выставки вместе с Екатериной Басовой она смонтировала ролик о волонтёрской работе.",
     "source": "https://t.me/followmylifeflow/1385",
@@ -898,10 +914,30 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
+    "id": "zeitschichten",
+    "title": "Zeitschichten",
+    "category": "Выставки",
+    "date": "18 июня — 2 июля 2023",
+    "sortDate": "2023-06-18",
+    "place": "НИИ Parazit, Санкт-Петербург",
+    "description": "Ксения работала волонтёром-медиатором на персональной выставке Греты Димарис. Скульптуры и инсталляции художницы связывали память и разные пласты российского прошлого.",
+    "source": "https://iliakronchev-ivanov.ru/zeitschichten",
+    "photo": "assets/works/zeitschichten.webp",
+    "photoCaption": "Фото экспозиции — Алиса Гиль.",
+    "photoSource": "https://iliakronchev-ivanov.ru/zeitschichten",
+    "extraSources": [
+      {
+        "title": "Выставочный календарь",
+        "url": "https://delartemagazine.com/calendar/art-calendar/vystavka-grety-dimaris-zeitschichten/"
+      }
+    ]
+  },
+  {
     "id": "inverted-safari",
     "title": "Перевёрнутое сафари. Современное искусство Африки",
     "category": "Выставки",
     "date": "Лето — осень 2023",
+    "sortDate": "2023-06",
     "place": "ЦВЗ «Манеж», Санкт-Петербург",
     "description": "На выставке современного африканского искусства Ксения работала волонтёром. Своими первыми впечатлениями от экспозиции она поделилась в июле.",
     "source": "https://t.me/followmylifeflow/244",
@@ -916,20 +952,40 @@ window.PORTFOLIO_WORKS = [
     ]
   },
   {
-    "id": "zeitschichten",
-    "title": "Zeitschichten",
-    "category": "Выставки",
-    "date": "18 июня — 2 июля 2023",
-    "place": "НИИ Parazit, Санкт-Петербург",
-    "description": "Ксения работала волонтёром-медиатором на персональной выставке Греты Димарис. Скульптуры и инсталляции художницы связывали память и разные пласты российского прошлого.",
-    "source": "https://iliakronchev-ivanov.ru/zeitschichten",
-    "photo": "assets/works/zeitschichten.webp",
-    "photoCaption": "Фото экспозиции — Алиса Гиль.",
-    "photoSource": "https://iliakronchev-ivanov.ru/zeitschichten",
+    "id": "russian-ballet",
+    "title": "Первая позиция. Русский балет",
+    "category": "Экскурсии",
+    "date": "Весна 2023",
+    "sortDate": "2023-03",
+    "place": "ЦВЗ «Манеж», Санкт-Петербург",
+    "description": "Здесь Ксения начинала волонтёром и впервые проводила экскурсии. Выставка рассказывала об истории балета в России.",
+    "source": "https://t.me/followmylifeflow/5477",
+    "photo": "assets/works/russian-ballet.webp",
+    "photoCaption": "Балет в Манеже. Коллаж из дневника Ксении.",
+    "photoSource": "https://t.me/followmylifeflow/5477",
     "extraSources": [
       {
-        "title": "Выставочный календарь",
-        "url": "https://delartemagazine.com/calendar/art-calendar/vystavka-grety-dimaris-zeitschichten/"
+        "title": "Страница выставки в Манеже",
+        "url": "https://manege.spb.ru/events/10953/"
+      }
+    ]
+  },
+  {
+    "id": "nn-in-the-manege",
+    "title": "Н.Н. Живопись и графика из коллекции МИСП",
+    "category": "Выставки",
+    "date": "1 сентября 2022",
+    "sortDate": "2022-09-01",
+    "place": "ЦВЗ «Манеж», Санкт-Петербург",
+    "description": "Одна из первых волонтёрских смен Ксении в Манеже. Об этом опыте она рассказала, сопоставив выставки трёх сентябрей.",
+    "source": "https://t.me/followmylifeflow/2971",
+    "photo": "assets/works/nn-in-the-manege.webp",
+    "photoCaption": "Сентябрь 2022 года. Кадр из альбома Ксении о трёх выставках Манежа.",
+    "photoSource": "https://t.me/followmylifeflow/2971",
+    "extraSources": [
+      {
+        "title": "Страница выставки в Манеже",
+        "url": "https://manege.spb.ru/events/vystavochnyj-proekt-n-n/"
       }
     ]
   }
