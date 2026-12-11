@@ -1,4 +1,5 @@
 :root {
+  --photo-radius: .5rem;
   color-scheme: light;
   --paper: #f5f2e9;
   --surface: #e8ebdf;
@@ -278,7 +279,7 @@ h1, h2, h3, p, figure { margin: 0; }
 }
 .author-inner h2 i { font-weight: 500; color: var(--accent); }
 .author-copy { max-width: 37rem; padding-top: .13rem; }
-.author-photo img { width: 100%; height: auto; }
+.author-photo img { width: 100%; height: auto; border-radius: var(--photo-radius); }
 .author-photo figcaption { margin-top: .55rem; color: var(--muted); font: italic 500 1.1rem/1.26 var(--serif); }
 .author-copy h2 + p { font: 500 clamp(1.45rem, 1.99vw, 2.25rem)/1.17 var(--serif); }
 .author-copy p + p { margin-top: 1rem; }
