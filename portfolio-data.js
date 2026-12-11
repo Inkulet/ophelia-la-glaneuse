@@ -85,10 +85,6 @@ window.PORTFOLIO_WORKS = [
       {
         "title": "Запись после лекции",
         "url": "https://t.me/followmylifeflow/6201"
-      },
-      {
-        "title": "Афиша в Instagram",
-        "url": "https://www.instagram.com/p/Dgc-xPqEczg/"
       }
     ]
   },
@@ -355,10 +351,6 @@ window.PORTFOLIO_WORKS = [
       {
         "title": "О первом выступлении",
         "url": "https://t.me/followmylifeflow/4752"
-      },
-      {
-        "title": "Запись о выступлении в Instagram",
-        "url": "https://www.instagram.com/p/DWHjGYJDIX1/"
       }
     ]
   },
